@@ -1,3 +1,4 @@
-
 ---
-*ENIAD Berkane — Engineering Curriculum Documentation | Maintained by Bosaj*
+<div align="center">
+  <sub>eniad-explainable-ai • ENIAD Berkane • © 2026 Oussama EL HADJI</sub>
+</div>
