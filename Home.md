@@ -5,6 +5,8 @@
 [![Project Board](https://img.shields.io/badge/Project_Board-Project_36-blue?style=flat-square&logo=github)](https://github.com/users/Bosaj/projects/36)
 [![Curated List](https://img.shields.io/badge/Curated_List-ENIAD_Academic_Projects-gold?style=flat-square&logo=github)](https://github.com/stars/Bosaj/lists/eniad-academic-projects)
 
+**Live:** <https://bosaj-xai-model-interpretability-suite.static.hf.space>
+
 Welcome to the official technical documentation and engineering reference for **ENIAD Explainable AI (XAI) Suite**.
 
 ---
